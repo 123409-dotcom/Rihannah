@@ -34,7 +34,7 @@ const PRODUCTS = [
         name: "Two piece",
         category: "Trouser",
         price: 700,
-        image: "images/twopiece.jpeg",
+        image: "images/Twopiece.jpeg",
         color: "#9db4a0",
         size: "M to XL",
         note: "They are soft"
@@ -112,7 +112,7 @@ const PRODUCTS = [
         name: "Leather tote",
         category: "Accessories",
         price: 680,
-        image: "images/handbag.jpeg",
+        image: "images/Handbag.jpeg",
         color: "#6b3a2a",
         size: "All sizes",
         note: "Fits a 14-inch laptop"
