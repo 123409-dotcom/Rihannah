@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Riry's Fine Closet</title>
+    <meta name="description" content="Shop clothing, bags, shoes and accessories at Riry's Fine Closet in Eldoret, Kenya.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="riry.css">
+    <script src="riry.js" defer></script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#shop">Skip to the shop</a>
+
+<header class="site-header">
+    <a class="brand" href="#top">Riry's Fine Closet</a>
+
+    <nav aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="icon-btn" id="wishlistToggle" aria-pressed="false">
+            Saved <span class="count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="cartOpen" aria-controls="cartDrawer" aria-expanded="false">
+            Bag <span class="count" id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<main id="top">
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Pieces worth hanging on to.</h1>
+            <p>Riry's Fine Closet is a clothing and accessories shop managed by its proprietor, Rihnnah.</p>
+            <p>Riry picks every item by hand. Browse the collection, save what you love, and send your shopping bag directly to Riry on WhatsApp.</p>
+        </div>
+
+        <div class="rail" role="group" aria-label="Browse categories">
+            <div class="rail-bar" aria-hidden="true"></div>
+            <button class="tag" data-category="Bags"><span>Bags</span></button>
+            <button class="tag" data-category="Trouser"><span>Two Piece</span></button>
+            <button class="tag" data-category="Bottles"><span>Bottles</span></button>
+            <button class="tag" data-category="Short"><span>Shorts</span></button>
+            <button class="tag" data-category="Shoes"><span>Shoes</span></button>
+            <button class="tag" data-category="Shirts"><span>Shirts</span></button>
+        </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="shopTitle">
+        <div class="shop-head">
+            <h2 id="shopTitle">The closet</h2>
+
+            <div class="controls">
+                <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+
+                <label class="sort">
+                    Sort by
+                    <select id="sort">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                        <option value="name">Name</option>
+                    </select>
+                </label>
+            </div>
+        </div>
+
+        <p class="result-note" id="resultNote" aria-live="polite"></p>
+        <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Riry</h2>
+        <p>Riry's Fine Closet is a small shop where every piece is selected with attention to fit, fabric and quality. It is located in Kesses, Eldoret.</p>
+        <p>Each item is sold individually or in small batches. Find something you love and add it to your shopping bag.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get in touch with Riry</h2>
+        <p>Have questions about sizing, delivery or an order? Contact us through WhatsApp.</p>
+        <a class="btn" id="contactLink" href="#" target="_blank" rel="noopener">Message on WhatsApp</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; <span id="year"></span> Riry's Fine Closet</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Your shopping bag" aria-hidden="true">
+    <div class="drawer-head">
+        <h2>Your bag</h2>
+        <button class="icon-btn" id="cartClose">Close</button>
+    </div>
+
+    <ul class="cart-list" id="cartList"></ul>
+
+    <div class="drawer-foot">
+        <p class="total">
+            <span>Total</span>
+            <strong id="cartTotal"></strong>
+        </p>
+
+        <button class="btn" id="checkout">Send bag to Riry on WhatsApp</button>
+        <button class="link-btn" id="clearCart">Empty bag</button>
+    </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
