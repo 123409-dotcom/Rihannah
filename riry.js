@@ -6,7 +6,7 @@
 
 const CONFIG = {
     currency: "KSh",
-    whatsapp: "254764517359",
+    whatsapp: "0119418309",
     shopName: "Riry's Fine Closet"
 };
 
@@ -141,11 +141,12 @@ const PRODUCTS = [
         badge: "New"
     }
 
+
 ];
 
 
 /* =========================================================
-   3. CATEGORIES
+3. CATEGORIES
 ========================================================= */
 
 const CATEGORIES = [
@@ -159,7 +160,7 @@ const CATEGORIES = [
 
 
 /* =========================================================
-   4. STATE
+4. STATE
 ========================================================= */
 
 const state = {
